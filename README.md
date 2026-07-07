@@ -1,16 +1,40 @@
-# React + Vite
+Description:
+A creative redesign assessment for Salesverse, featuring a modern, high-contrast B2B landing page. This project focuses on UI/UX improvements, structured design principles, and technical implementation using React, Tailwind CSS, and Framer Motion.
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Key Features:
 
-Currently, two official plugins are available:
+Reimagined visual identity with a high-contrast minimalist aesthetic.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Component-based architecture with separate pages for What We Do, Customer Success, Company, Pricing, and Contact.
 
-## React Compiler
+Responsive design optimized for mobile and desktop devices.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Dynamic UI components including:
 
-## Expanding the Oxlint configuration
+Interactive tab-based process flows.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+Animated performance graphs and data visualization.
+
+Auto-sliding testimonial carousel.
+
+Infinite partner logo marquee.
+
+Form validation and submission handling with visual success feedback.
+
+Technical Stack:
+
+Frontend: React.js
+
+Build Tool: Vite
+
+Styling: Tailwind CSS
+
+Animations: Framer Motion
+
+Icons: Lucide React
+
+Assessment Notes:
+
+Logo Redesign Strategy: Focused on geometric simplification, increased legibility, and a shift to a modern color palette to elevate corporate trust.
+
+Website Concept: Transitioned from legacy 3D assets to a structured, data-driven "Bento Box" layout to better communicate ROI and service credibility.
