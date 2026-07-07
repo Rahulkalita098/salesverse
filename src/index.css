@@ -1,0 +1,25 @@
+@import "tailwindcss";
+@keyframes slide {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+.animate-slide {
+  display: flex;
+  width: 200%;
+  animation: slide 25s linear infinite;
+}
+.animate-slide:hover {
+  animation-play-state: paused;
+}
+.animate-slide-slow {
+  display: flex;
+  width: fit-content;
+  animation: slide 45s linear infinite;
+}
+.animate-slide-slow:hover {
+  animation-play-state: paused;
+}
